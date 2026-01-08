@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Distance Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container-wrapper">
+
+    <!-- LADO ESQUERDO -->
+    <div class="info-section">
+      <div class="info-content">
+        <h1>Bem-vindo ao Distance Tracker</h1>
+        <p>
+          Calcule os custos, o valor do frete e o lucro estimado
+          de forma simples e rápida para suas entregas.
+        </p>
+      </div>
+    </div>
+
+    <!-- LADO DIREITO -->
+    <div class="form-section">
+
+      <img src="img/logo.png" alt="Logotipo Distance Tracker" class="logo">
+
+      <h2>Preencha os Dados</h2>
+
+      <form id="distance-form">
+
+        <label>Distância da entrega (km):</label>
+        <input type="number" id="distance-km" step="0.1">
+
+        <label>Valor por km (R$):</label>
+        <input type="number" id="price-per-km" step="0.01">
+
+        <label>Valor da Gasolina (R$/L):</label>
+        <input type="number" id="fuel-price" step="0.01">
+
+        <label>Consumo do Veículo (km/L):</label>
+        <input type="number" id="vehicle-consumption" step="0.1">
+
+        <button type="button" id="calculate-button">
+          Calcular
+        </button>
+
+      </form>
+
+      <!-- RESULTADO -->
+      <div id="results" class="hidden"></div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+
+

@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1e1e2f, #3b3b5f);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  color: #ffffff;
+}
+
+.container-wrapper {
+  display: flex;
+  gap: 60px;
+  max-width: 1000px;
+  width: 100%;
+  padding: 20px;
+}
+
+/* ESQUERDA */
+.info-section {
+  flex: 1;
+  display: flex;
+  align-items: center;
+}
+
+.info-content {
+  max-width: 420px;
+}
+
+.info-section h1 {
+  color: #00ffff;
+  margin-bottom: 15px;
+}
+
+.info-section p {
+  line-height: 1.6;
+}
+
+/* FORM CARD */
+.form-section {
+  background-color: #29293d;
+  padding: 30px;
+  border-radius: 18px;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.5);
+}
+
+.logo {
+  display: block;
+  margin: 0 auto 15px;
+  width: 110px;
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 6px;
+  display: block;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 16px;
+  border-radius: 8px;
+  border: none;
+  background: #1e1e2f;
+  color: #fff;
+}
+
+button {
+  width: 100%;
+  padding: 14px;
+  background: #00ffff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #00ced1;
+}
+
+/* RESULTADO */
+#results {
+  margin-top: 32px; /* 👉 AFASTA DO BOTÃO (duas linhas) */
+  padding: 18px;
+  background: #1e1e2f;
+  border-radius: 12px;
+  text-align: center; /* 👉 CENTRALIZADO */
+  line-height: 1.8;
+  border: 1px solid rgba(0,255,255,0.3);
+}
+
+#results.hidden {
+  display: none;
+}
+
+/* MOBILE */
+@media (max-width: 768px) {
+  .container-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .info-section {
+    justify-content: center;
+  }
+}
+
